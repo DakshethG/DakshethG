@@ -104,7 +104,7 @@ Hybrid quantum-classical framework for camouflaged object detection.
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=DakshethG&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DakshethG&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&langs_count=8" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DakshethG&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" />
+<img src="https://streak-stats.demolab.com?user=DakshethG&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF&date_format=M%20j%5B%2C%20Y%5D" />
 
 <img src="https://github-profile-trophy.vercel.app/?username=DakshethG&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15" />
 
